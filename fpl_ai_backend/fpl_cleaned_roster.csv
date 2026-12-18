@@ -2,18 +2,18 @@ id,web_name,team,element_type,now_cost,team_name,price
 1,Raya,1,1,62,Arsenal,6.2
 2,Arrizabalaga,1,1,49,Arsenal,4.9
 3,Meslier,1,1,49,Arsenal,4.9
-4,Gabriel,1,2,82,Arsenal,8.2
+4,Gabriel,1,2,83,Arsenal,8.3
 5,J.Timber,1,2,65,Arsenal,6.5
 6,Saliba,1,2,59,Arsenal,5.9
 7,Lewis-Skelly,1,3,52,Arsenal,5.2
 8,Calafiori,1,2,56,Arsenal,5.6
 9,Hincapie,1,2,52,Arsenal,5.2
 10,White,1,2,52,Arsenal,5.2
-11,Mosquera,1,2,51,Arsenal,5.1
+11,Mosquera,1,2,50,Arsenal,5.0
 12,Saka,1,3,94,Arsenal,9.4
 13,Rice,1,3,74,Arsenal,7.4
 14,Eze,1,3,62,Arsenal,6.2
-15,Ødegaard,1,3,66,Arsenal,6.6
+15,Ødegaard,1,3,67,Arsenal,6.7
 16,Madueke,1,3,62,Arsenal,6.2
 17,Merino,1,3,56,Arsenal,5.6
 18,Martinelli,1,3,63,Arsenal,6.3
@@ -25,7 +25,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 25,Gyökeres,1,4,69,Arsenal,6.9
 26,Havertz,1,4,74,Arsenal,7.4
 27,G.Jesus,1,4,59,Arsenal,5.9
-31,Konsa,1,2,48,Arsenal,4.8
+31,Konsa,1,2,46,Arsenal,4.6
 452,Bruno G.,1,3,67,Arsenal,6.7
 557,Tzolis,1,3,60,Arsenal,6.0
 29,M.Bizot,2,1,45,Aston Villa,4.5
@@ -46,7 +46,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 48,Onana,2,3,49,Aston Villa,4.9
 49,Iling Jr,2,3,50,Aston Villa,5.0
 50,Burrowes,2,3,43,Aston Villa,4.3
-51,George Hemmings,2,3,43,Aston Villa,4.3
+51,George Hemmings,2,3,42,Aston Villa,4.2
 52,Alysson,2,3,50,Aston Villa,5.0
 53,Manzambi,2,3,63,Aston Villa,6.3
 54,Gomes,2,3,55,Aston Villa,5.5
@@ -68,7 +68,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 57,Petrović,3,1,45,Bournemouth,4.5
 58,Forster,3,1,39,Bournemouth,3.9
 59,Dennis,3,1,40,Bournemouth,4.0
-60,Hill,3,2,58,Bournemouth,5.8
+60,Hill,3,2,59,Bournemouth,5.9
 61,Truffert,3,2,54,Bournemouth,5.4
 62,Diakité,3,2,49,Bournemouth,4.9
 63,Milosavljević,3,2,49,Bournemouth,4.9
@@ -76,7 +76,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 65,J.Araujo,3,2,44,Bournemouth,4.4
 66,Soler,3,2,40,Bournemouth,4.0
 67,Rayan,3,3,63,Bournemouth,6.3
-68,Tavernier,3,3,70,Bournemouth,7.0
+68,Tavernier,3,3,69,Bournemouth,6.9
 69,Scott,3,3,59,Bournemouth,5.9
 70,Kluivert,3,3,59,Bournemouth,5.9
 71,Cook,3,3,48,Bournemouth,4.8
@@ -87,7 +87,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 76,Tóth.A,3,3,48,Bournemouth,4.8
 77,Adli,3,3,48,Bournemouth,4.8
 78,Kroupi.Jr,3,3,73,Bournemouth,7.3
-79,Evanilson,3,4,68,Bournemouth,6.8
+79,Evanilson,3,4,67,Bournemouth,6.7
 80,Enes Ünal,3,4,55,Bournemouth,5.5
 81,Rodríguez,3,4,60,Bournemouth,6.0
 566,Silva,3,2,52,Bournemouth,5.2
@@ -99,14 +99,14 @@ id,web_name,team,element_type,now_cost,team_name,price
 84,Collins,4,2,54,Brentford,5.4
 85,Van den Berg,4,2,49,Brentford,4.9
 86,Lewis-Potter,4,3,56,Brentford,5.6
-87,Ajer,4,2,46,Brentford,4.6
+87,Ajer,4,2,47,Brentford,4.7
 88,Kayode,4,2,45,Brentford,4.5
 89,Henry,4,2,43,Brentford,4.3
 90,Hickey,4,2,44,Brentford,4.4
 92,Ji-soo,4,2,44,Brentford,4.4
 93,Schuster,4,2,43,Brentford,4.3
-94,Schade,4,3,59,Brentford,5.9
-95,O.Dango,4,3,62,Brentford,6.2
+94,Schade,4,3,58,Brentford,5.8
+95,O.Dango,4,3,63,Brentford,6.3
 96,Damsgaard,4,3,52,Brentford,5.2
 97,Jensen,4,3,54,Brentford,5.4
 98,Janelt,4,3,50,Brentford,5.0
@@ -123,8 +123,8 @@ id,web_name,team,element_type,now_cost,team_name,price
 657,Nunes,4,3,45,Brentford,4.5
 660,Fredrick,4,2,40,Brentford,4.0
 661,Balcombe,4,1,40,Brentford,4.0
-109,Verbruggen,5,1,48,Brighton,4.8
-111,Steele,5,1,39,Brighton,3.9
+109,Verbruggen,5,1,49,Brighton,4.9
+111,Steele,5,1,38,Brighton,3.8
 113,F.Kadıoğlu,5,2,43,Brighton,4.3
 114,Boscagli,5,2,45,Brighton,4.5
 115,De Cuyper,5,2,57,Brighton,5.7
@@ -136,22 +136,22 @@ id,web_name,team,element_type,now_cost,team_name,price
 121,Mitoma,5,3,59,Brighton,5.9
 122,Minteh,5,3,58,Brighton,5.8
 123,Hinshelwood,5,3,58,Brighton,5.8
-124,Groß,5,3,64,Brighton,6.4
+124,Groß,5,3,63,Brighton,6.3
 125,Georginio,5,4,52,Brighton,5.2
 126,O'Riley,5,3,54,Brighton,5.4
-127,Gomez,5,3,51,Brighton,5.1
+127,Gomez,5,3,50,Brighton,5.0
 128,Buonanotte,5,3,50,Brighton,5.0
-129,Ayari,5,3,54,Brighton,5.4
+129,Ayari,5,3,53,Brighton,5.3
 130,Wieffer,5,2,48,Brighton,4.8
 132,Howell,5,3,45,Brighton,4.5
 133,Watson,5,3,50,Brighton,5.0
 134,Oriola,5,3,43,Brighton,4.3
 135,Yohanna,5,3,47,Brighton,4.7
 137,Tzimas,5,4,54,Brighton,5.4
-138,Kostoulas,5,4,55,Brighton,5.5
+138,Kostoulas,5,4,54,Brighton,5.4
 139,Ferguson,5,4,49,Brighton,4.9
 328,Struijk,5,2,49,Brighton,4.9
-504,Vuskovic,5,2,54,Brighton,5.4
+504,Vuskovic,5,2,55,Brighton,5.5
 594,David,5,4,59,Brighton,5.9
 600,Osman,5,3,49,Brighton,4.9
 605,Yalcouyé,5,3,43,Brighton,4.3
@@ -197,13 +197,13 @@ id,web_name,team,element_type,now_cost,team_name,price
 669,Sharman-Lowe,6,1,39,Chelsea,3.9
 670,Subuloye,6,2,40,Chelsea,4.0
 91,Pinnock,7,2,45,Coventry City,4.5
-104,Onyeka,7,3,48,Coventry City,4.8
-110,Rushworth,7,1,45,Coventry City,4.5
+104,Onyeka,7,3,47,Coventry City,4.7
+110,Rushworth,7,1,44,Coventry City,4.4
 171,Dovin,7,1,40,Coventry City,4.0
 172,Wilson,7,1,44,Coventry City,4.4
-173,Thomas,7,2,40,Coventry City,4.0
+173,Thomas,7,2,39,Coventry City,3.9
 174,Kitching,7,2,40,Coventry City,4.0
-175,van Ewijk,7,2,39,Coventry City,3.9
+175,van Ewijk,7,2,38,Coventry City,3.8
 176,Dasilva,7,2,40,Coventry City,4.0
 177,Kesler-Hayden,7,2,39,Coventry City,3.9
 178,Bidwell,7,2,40,Coventry City,4.0
@@ -227,7 +227,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 196,Markelo,7,4,50,Coventry City,5.0
 197,Bassette,7,4,45,Coventry City,4.5
 492,Awoniyi,7,4,54,Coventry City,5.4
-575,Yirenkyi,7,3,47,Coventry City,4.7
+575,Yirenkyi,7,3,46,Coventry City,4.6
 584,Hamer,7,3,52,Coventry City,5.2
 599,Cherif,7,4,50,Coventry City,5.0
 623,Bentley,7,1,39,Coventry City,3.9
@@ -239,11 +239,11 @@ id,web_name,team,element_type,now_cost,team_name,price
 199,Benitez,8,1,44,Crystal Palace,4.4
 202,Richards,8,2,48,Crystal Palace,4.8
 203,Canvot,8,2,47,Crystal Palace,4.7
-204,Mitchell,8,2,43,Crystal Palace,4.3
+204,Mitchell,8,2,42,Crystal Palace,4.2
 205,Sosa,8,2,45,Crystal Palace,4.5
 206,Chadi Riad,8,2,43,Crystal Palace,4.3
 207,Mingueza,8,2,42,Crystal Palace,4.2
-208,Sarr,8,3,62,Crystal Palace,6.2
+208,Sarr,8,3,61,Crystal Palace,6.1
 210,Wharton,8,3,53,Crystal Palace,5.3
 211,Yeremy,8,3,55,Crystal Palace,5.5
 212,Hughes,8,3,42,Crystal Palace,4.2
@@ -257,13 +257,13 @@ id,web_name,team,element_type,now_cost,team_name,price
 220,Cardines,8,2,45,Crystal Palace,4.5
 221,Drakes-Thomas,8,3,43,Crystal Palace,4.3
 222,Strand Larsen,8,4,59,Crystal Palace,5.9
-223,Mateta,8,4,63,Crystal Palace,6.3
+223,Mateta,8,4,64,Crystal Palace,6.4
 224,Nketiah,8,4,53,Crystal Palace,5.3
 225,Uche,8,4,50,Crystal Palace,5.0
 241,McNeil,8,3,52,Crystal Palace,5.2
-555,Matthews,8,1,40,Crystal Palace,4.0
+555,Matthews,8,1,39,Crystal Palace,3.9
 577,Tomiyasu,8,2,43,Crystal Palace,4.3
-588,Khalaili,8,2,50,Crystal Palace,5.0
+588,Khalaili,8,2,49,Crystal Palace,4.9
 595,Gozo,8,3,48,Crystal Palace,4.8
 633,Ahanor,8,2,45,Crystal Palace,4.5
 643,Chilwell,8,2,43,Crystal Palace,4.3
@@ -289,14 +289,14 @@ id,web_name,team,element_type,now_cost,team_name,price
 244,Armstrong,9,3,50,Everton,5.0
 245,Dibling,9,3,53,Everton,5.3
 246,Röhl,9,3,49,Everton,4.9
-247,Hackney,9,3,53,Everton,5.3
+247,Hackney,9,3,52,Everton,5.2
 248,Beto,9,4,54,Everton,5.4
 249,Barry,9,4,57,Everton,5.7
-649,Maitland-Niles,9,2,44,Everton,4.4
+649,Maitland-Niles,9,2,43,Everton,4.3
 654,Graham,9,3,44,Everton,4.4
 676,G. Pickford,9,1,40,Everton,4.0
 250,Leno,10,1,45,Fulham,4.5
-251,Lecomte,10,1,40,Fulham,4.0
+251,Lecomte,10,1,39,Fulham,3.9
 252,McNally,10,1,40,Fulham,4.0
 253,Andersen,10,2,50,Fulham,5.0
 254,Robinson,10,2,43,Fulham,4.3
@@ -307,12 +307,12 @@ id,web_name,team,element_type,now_cost,team_name,price
 261,Iwobi,10,3,54,Fulham,5.4
 262,Smith Rowe,10,3,52,Fulham,5.2
 263,Kevin,10,3,51,Fulham,5.1
-264,Bobb,10,3,55,Fulham,5.5
+264,Bobb,10,3,54,Fulham,5.4
 265,Berge,10,3,48,Fulham,4.8
 266,Cairney,10,3,49,Fulham,4.9
 268,King,10,3,52,Fulham,5.2
 269,Sessegnon,10,2,43,Fulham,4.3
-270,Reed,10,3,43,Fulham,4.3
+270,Reed,10,3,42,Fulham,4.2
 271,Muniz,10,4,53,Fulham,5.3
 272,Kusi-Asare,10,4,42,Fulham,4.2
 569,Gonzalo,10,4,56,Fulham,5.6
@@ -324,6 +324,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 636,Ángel,10,3,50,Fulham,5.0
 650,Affengruber,10,2,44,Fulham,4.4
 674,Kaiser,10,1,40,Fulham,4.0
+680,Casey,10,3,45,Fulham,4.5
 240,Iroegbunam,11,3,50,Hull City,5.0
 273,Phillips,11,1,39,Hull City,3.9
 274,Butland,11,1,44,Hull City,4.4
@@ -353,7 +354,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 298,Destan,11,4,45,Hull City,4.5
 299,Burstow,11,4,45,Hull City,4.5
 340,Gelhardt,11,3,50,Hull City,5.0
-556,Targett,11,2,39,Hull City,3.9
+556,Targett,11,2,38,Hull City,3.8
 563,Morita,11,3,49,Hull City,4.9
 572,Tzolakis,11,1,47,Hull City,4.7
 574,Hjertø-Dahl,11,3,47,Hull City,4.7
@@ -374,7 +375,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 302,Button,12,1,39,Ipswich Town,3.9
 303,Kipré,12,2,38,Ipswich Town,3.8
 304,O'Shea,12,2,39,Ipswich Town,3.9
-305,Davis,12,2,40,Ipswich Town,4.0
+305,Davis,12,2,39,Ipswich Town,3.9
 306,Greaves,12,2,38,Ipswich Town,3.8
 307,Johnson,12,2,40,Ipswich Town,4.0
 308,Furlong,12,2,39,Ipswich Town,3.9
@@ -384,25 +385,25 @@ id,web_name,team,element_type,now_cost,team_name,price
 312,Taylor,12,3,44,Ipswich Town,4.4
 313,Clarke,12,3,52,Ipswich Town,5.2
 314,Ogbene,12,3,49,Ipswich Town,4.9
-315,Fatawu,12,3,54,Ipswich Town,5.4
+315,Fatawu,12,3,53,Ipswich Town,5.3
 316,Emersonn,12,4,53,Ipswich Town,5.3
 317,Hirst,12,4,50,Ipswich Town,5.0
-318,Philogene,12,3,54,Ipswich Town,5.4
+318,Philogene,12,3,53,Ipswich Town,5.3
 319,Szmodics,12,3,50,Ipswich Town,5.0
-320,Akpom,12,4,50,Ipswich Town,5.0
+320,Akpom,12,4,49,Ipswich Town,4.9
 321,Walle Egeli,12,4,43,Ipswich Town,4.3
 322,Al-Hamadi,12,4,50,Ipswich Town,5.0
-323,McAteer,12,3,43,Ipswich Town,4.3
+323,McAteer,12,3,42,Ipswich Town,4.2
 324,Mehmeti,12,3,47,Ipswich Town,4.7
 554,Van Oevelen,12,1,45,Ipswich Town,4.5
-562,Maeda,12,3,52,Ipswich Town,5.2
-564,Scherpen,12,1,44,Ipswich Town,4.4
+562,Maeda,12,3,51,Ipswich Town,5.1
+564,Scherpen,12,1,43,Ipswich Town,4.3
 571,Florentino,12,3,48,Ipswich Town,4.8
 591,Enciso,12,3,55,Ipswich Town,5.5
 592,Ouattara,12,2,40,Ipswich Town,4.0
 602,Humphreys,12,3,45,Ipswich Town,4.5
 619,Palacios,12,3,50,Ipswich Town,5.0
-640,Flemming,12,4,55,Ipswich Town,5.5
+640,Flemming,12,4,54,Ipswich Town,5.4
 260,Wilson,13,3,61,Leeds,6.1
 326,Perri,13,1,45,Leeds,4.5
 327,Bijol,13,2,49,Leeds,4.9
@@ -411,9 +412,9 @@ id,web_name,team,element_type,now_cost,team_name,price
 331,Gudmundsson,13,2,45,Leeds,4.5
 332,Justin,13,2,46,Leeds,4.6
 333,Bornauw,13,2,45,Leeds,4.5
-334,Muharemović,13,2,53,Leeds,5.3
+334,Muharemović,13,2,54,Leeds,5.4
 335,Stach,13,3,59,Leeds,5.9
-336,Okafor,13,3,58,Leeds,5.8
+336,Okafor,13,3,57,Leeds,5.7
 337,Aaronson,13,3,51,Leeds,5.1
 338,Ampadu,13,3,53,Leeds,5.3
 339,Longstaff,13,3,48,Leeds,4.8
@@ -422,7 +423,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 343,James,13,3,49,Leeds,4.9
 344,Gruev,13,3,50,Leeds,5.0
 345,Tanaka,13,3,49,Leeds,4.9
-346,Calvert-Lewin,13,4,63,Leeds,6.3
+346,Calvert-Lewin,13,4,64,Leeds,6.4
 347,Nmecha,13,4,52,Leeds,5.2
 348,Piroe,13,4,50,Leeds,5.0
 349,Mateo Joseph,13,4,44,Leeds,4.4
@@ -430,7 +431,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 598,Elvedi,13,2,45,Leeds,4.5
 603,Lienou,13,2,40,Leeds,4.0
 604,Cresswell,13,3,44,Leeds,4.4
-625,Cairns,13,1,40,Leeds,4.0
+625,Cairns,13,1,39,Leeds,3.9
 629,Zetterer,13,1,40,Leeds,4.0
 641,Bard,13,2,45,Leeds,4.5
 648,Bahoya,13,3,48,Leeds,4.8
@@ -439,7 +440,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 352,Woodman,14,1,39,Liverpool,3.9
 353,Pecsi,14,1,40,Liverpool,4.0
 354,Jaros,14,1,40,Liverpool,4.0
-355,Davies,14,1,40,Liverpool,4.0
+355,Davies,14,1,39,Liverpool,3.9
 356,Virgil,14,2,65,Liverpool,6.5
 357,Frimpong,14,2,51,Liverpool,5.1
 358,Kerkez,14,2,52,Liverpool,5.2
@@ -450,7 +451,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 363,Leoni,14,2,39,Liverpool,3.9
 364,Tsimikas,14,2,48,Liverpool,4.8
 365,Ramsay,14,2,40,Liverpool,4.0
-366,Wirtz,14,3,80,Liverpool,8.0
+366,Wirtz,14,3,81,Liverpool,8.1
 367,Gakpo,14,3,70,Liverpool,7.0
 368,Szoboszlai,14,3,69,Liverpool,6.9
 369,Ngumoha,14,3,57,Liverpool,5.7
@@ -463,16 +464,17 @@ id,web_name,team,element_type,now_cost,team_name,price
 376,Bajcetic,14,3,50,Liverpool,5.0
 377,Munoz,14,3,64,Liverpool,6.4
 378,McConnell,14,3,43,Liverpool,4.3
-379,Isak,14,4,94,Liverpool,9.4
+379,Isak,14,4,93,Liverpool,9.3
 380,Ekitiké,14,4,74,Liverpool,7.4
 381,Koumas,14,3,49,Liverpool,4.9
 382,Danns,14,4,45,Liverpool,4.5
 383,Elliott,14,3,54,Liverpool,5.4
 579,Araujo,14,2,55,Liverpool,5.5
-627,Barcola,14,3,81,Liverpool,8.1
+627,Barcola,14,3,80,Liverpool,8.0
 678,Chambers,14,2,40,Liverpool,4.0
+682,Ndiaye,14,2,40,Liverpool,4.0
 155,Enzo,15,3,68,Man City,6.8
-237,Ndiaye,15,3,57,Man City,5.7
+237,Ndiaye,15,3,56,Man City,5.6
 384,Donnarumma,15,1,54,Man City,5.4
 386,Bettinelli,15,1,44,Man City,4.4
 387,O'Reilly,15,2,62,Man City,6.2
@@ -488,7 +490,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 397,Semenyo,15,3,81,Man City,8.1
 398,Foden,15,3,68,Man City,6.8
 399,Cherki,15,3,75,Man City,7.5
-400,Doku,15,3,75,Man City,7.5
+400,Doku,15,3,74,Man City,7.4
 402,Rodrigo,15,3,65,Man City,6.5
 404,Reijnders,15,3,60,Man City,6.0
 406,Kovačić,15,3,53,Man City,5.3
@@ -505,7 +507,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 628,Allan,15,3,60,Man City,6.0
 653,Samba,15,3,44,Man City,4.4
 43,Tielemans,16,3,56,Man Utd,5.6
-131,Baleba,16,3,49,Man Utd,4.9
+131,Baleba,16,3,48,Man Utd,4.8
 162,Andrey Santos,16,3,46,Man Utd,4.6
 325,Darlow,16,1,44,Man Utd,4.4
 412,Lammens,16,1,47,Man Utd,4.7
@@ -522,9 +524,9 @@ id,web_name,team,element_type,now_cost,team_name,price
 423,Shaw,16,2,42,Man Utd,4.2
 424,Amass,16,2,39,Man Utd,3.9
 425,Fredricson,16,2,40,Man Utd,4.0
-426,B.Fernandes,16,3,116,Man Utd,11.6
-427,Mbeumo,16,3,77,Man Utd,7.7
-428,Cunha,16,3,77,Man Utd,7.7
+426,B.Fernandes,16,3,117,Man Utd,11.7
+427,Mbeumo,16,3,76,Man Utd,7.6
+428,Cunha,16,3,78,Man Utd,7.8
 429,Rashford,16,3,68,Man Utd,6.8
 430,Mount,16,3,54,Man Utd,5.4
 431,Amad,16,3,57,Man Utd,5.7
@@ -538,6 +540,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 439,Šeško,16,4,68,Man Utd,6.8
 440,Zirkzee,16,4,53,Man Utd,5.3
 441,Obi,16,4,45,Man Utd,4.5
+683,Armer,16,2,40,Man Utd,4.0
 405,N.Gonzalez,17,3,55,Newcastle,5.5
 442,Pope,17,1,48,Newcastle,4.8
 443,Gillespie,17,1,44,Newcastle,4.4
@@ -549,7 +552,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 449,Hall,17,2,52,Newcastle,5.2
 450,Livramento,17,2,48,Newcastle,4.8
 451,A.Murphy,17,2,40,Newcastle,4.0
-453,Barnes,17,3,64,Newcastle,6.4
+453,Barnes,17,3,65,Newcastle,6.5
 454,Elanga,17,3,60,Newcastle,6.0
 456,J.Ramsey,17,3,48,Newcastle,4.8
 457,J.Murphy,17,3,59,Newcastle,5.9
@@ -557,9 +560,9 @@ id,web_name,team,element_type,now_cost,team_name,price
 459,L.Miley,17,3,55,Newcastle,5.5
 460,Willock,17,3,50,Newcastle,5.0
 461,Touré,17,3,56,Newcastle,5.6
-462,Steur,17,3,47,Newcastle,4.7
+462,Steur,17,3,46,Newcastle,4.6
 463,Woltemade,17,4,59,Newcastle,5.9
-464,Wissa,17,4,58,Newcastle,5.8
+464,Wissa,17,4,57,Newcastle,5.7
 465,Osula,17,4,58,Newcastle,5.8
 466,Neave,17,4,45,Newcastle,4.5
 559,Bamba,17,3,47,Newcastle,4.7
@@ -572,6 +575,7 @@ id,web_name,team,element_type,now_cost,team_name,price
 664,Salia,17,4,45,Newcastle,4.5
 665,Mills,17,3,45,Newcastle,4.5
 666,Thompson,17,3,45,Newcastle,4.5
+681,Bernardinho Cá,17,4,45,Newcastle,4.5
 167,Delap,18,4,53,Nott'm Forest,5.3
 201,Muñoz,18,2,52,Nott'm Forest,5.2
 467,Sels,18,1,49,Nott'm Forest,4.9
